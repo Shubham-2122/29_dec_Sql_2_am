@@ -1,0 +1,19 @@
+create database yourname;
+
+CREATE TABLE student(
+    s_id int,
+    s_name varchar(20),
+    s_age int,
+    s_course varchar(20)
+);
+
+INSERT INTO student(s_id,s_name,s_age,s_course)
+VALUE(1,"sujal",23,"front-end")
+
+
+INSERT INTO student(s_id,s_name,s_age,s_course)
+VALUES(3,"mitesh",34,"python"),
+(4,"shubham",25,"front-end"),
+(5,"riya",28,"back-end"),
+(6,"rohan",45,"da"),
+(7,"nirav",35,"ds");
